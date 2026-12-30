@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /profile
+Disallow: /account
+Disallow: /wishlist
+Disallow: /order-success
+
+Sitemap: https://www.cfhandlooms.com/sitemap.xml

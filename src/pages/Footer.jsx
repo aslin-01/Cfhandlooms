@@ -131,7 +131,14 @@ export function Footer() {
           <ul className="mt-4 space-y-3 text-sm text-primary-foreground/70">
             <li className="flex items-start gap-3">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
-              <span>CF Handlooms — Arumanai, Kanyakumari District, Tamil Nadu</span>
+              <a
+                href="https://www.google.co.in/maps/place/Chalachal+Family+%26+Co+Import+Export/@8.373376,77.246955,17z/data=!3m1!4b1!4m6!3m5!1s0x3b04532a0fbfeac7:0x246ee8c458825a90!8m2!3d8.3733707!4d77.2518259!16s%2Fg%2F11nq15y9tp?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gold"
+              >
+                CF Handlooms — Arumanai, Kanyakumari District, Tamil Nadu
+              </a>
             </li>
             <li className="flex items-start gap-3">
               <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
